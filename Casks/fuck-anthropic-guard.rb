@@ -1,6 +1,6 @@
 cask "fuck-anthropic-guard" do
-  version "0.5.0"
-  sha256 "b36606ff5d2d57c7185065ad8d95210f6cb66b28367c5f068ee357f6b10bbcc6"
+  version "0.6.0"
+  sha256 "0ae34bb2d353c619b3eda3a7990602aa2cf2a89851992438d65872bedefe4fa0"
 
   url "https://github.com/LeiZiKang/fuck-anthropic-guard/releases/download/v#{version}/fuck-anthropic-guard-#{version}.zip"
   name "fuck-anthropic guard"
